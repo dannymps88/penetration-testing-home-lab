@@ -46,3 +46,7 @@ Only personally controlled lab VMs were in scope. The vulnerable VM must remain 
 
 ## Evidence basis
 Reconstructed from my original 5 December 2026 technical case study and its selected terminal transcriptions. Personal identifiers have been omitted.
+
+## Project 03 – Android Mobile Security Assessment
+
+[Android Mobile Security Assessment & Hardening](https://github.com/dannymps88/android-mobile-security-assessment) extends the portfolio into Android security architecture, application permissions, privacy, account protection and validated configuration hardening.
